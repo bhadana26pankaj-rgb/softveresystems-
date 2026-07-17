@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Technical Expertise | Softverse Systems</title>
+  <meta name="description" content="Explore the technical expertise of Softverse Systems in Application Services, Cloud, AI, and Data Engineering. See how we drive digital transformation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .expertise-hero {
+      padding: 140px 0 80px;
+      background: var(--white);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .expertise-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 60px;
+      padding-bottom: 100px;
+    }
+
+    .expertise-item {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .expertise-item:nth-child(even) {
+      direction: rtl;
+    }
+    
+    .expertise-item:nth-child(even) .expertise-content {
+      direction: ltr;
+      text-align: left;
+    }
+
+    @media (max-width: 992px) {
+      .expertise-item {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+      }
+      .expertise-item:nth-child(even) .expertise-content {
+        text-align: center;
+      }
+    }
+
+    .expertise-content h2 {
+      font-size: 36px;
+      margin-bottom: 24px;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+
+    .expertise-content p {
+      font-size: 18px;
+      color: var(--gray-600);
+      line-height: 1.8;
+      margin-bottom: 30px;
+    }
+
+    .expertise-image {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow-xl);
+      min-height: 400px;
+      background: linear-gradient(135deg, rgba(13, 110, 253, 0.05), rgba(0, 212, 255, 0.05));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .expertise-shape-canvas {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+    }
+
+    /* Small Adjustments to existing geo-shapes for content usage */
+    .expertise-image .geo-shape {
+      opacity: 0.8;
+      filter: blur(0.5px);
+    }
+
+    .headline-connector {
+      position: absolute;
+      width: 100px;
+      height: 2px;
+      background: var(--gradient-primary);
+      top: 50%;
+      z-index: 2;
+      opacity: 0.3;
+    }
+
+    .expertise-item:nth-child(odd) .headline-connector {
+      right: -50px;
+      transform: rotate(-15deg);
+    }
+
+    .expertise-item:nth-child(even) .headline-connector {
+      left: -50px;
+      transform: rotate(15deg);
+    }
+
+    @media (max-width: 992px) {
+      .headline-connector { display: none; }
+      .expertise-image { min-height: 300px; }
+    }
+
+    .expertise-badge {
+      display: inline-block;
+      padding: 8px 16px;
+      background: rgba(13, 110, 253, 0.1);
+      color: var(--blue);
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 14px;
+      margin-bottom: 16px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .expertise-features {
+      list-style: none;
+      padding: 0;
+      display: grid;
+      gap: 16px;
+    }
+
+    .expertise-features li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 16px;
+      color: var(--gray-700);
+    }
+
+    .expertise-features li i {
+      color: var(--cyan);
+      margin-top: 4px;
+    }
+  </style>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo" id="nav-logo">
+          <svg width="34" height="47" viewBox="0 0 34 47" fill="none" xmlns="http://www.w3.org/2000/svg" style="height: 40px; width: auto;">
+<path d="M21.0502 32.6528C18.8189 30.9617 16.3098 29.9063 13.87 28.7068C11.9704 27.7729 10.0728 26.8004 8.29314 25.6533C2.60551 21.9873 2.16814 15.0681 3.76769 10.6369C4.73312 7.96242 7.14356 4.9717 9.43481 3.34009C9.30148 4.25249 9.1261 5.14915 9.04632 6.05458C8.7892 8.97285 9.8015 11.3294 12.1025 13.1106C14.3334 14.8375 16.8688 15.9875 19.371 17.2146C21.2343 18.1284 23.079 19.0952 24.8667 20.1533C29.1297 22.6765 30.7603 26.6615 30.6184 31.5028C30.4768 36.3348 27.9871 39.8596 24.3691 42.7005C24.3236 42.7362 24.2478 42.7317 24.0876 42.7688C25.2701 38.7038 24.5412 35.2564 21.0502 32.6528Z" fill="#6879F6"/>
+<path d="M18.7318 44.1516C10.9508 48.825 2.95092 44.2403 0 39.4082C0.552202 39.534 1.0327 39.6483 1.51523 39.7528C4.56984 40.4141 7.1758 39.6528 9.28329 37.2403C10.5434 35.7977 11.4617 34.1427 12.2831 32.4204C12.4057 32.1632 12.5393 31.9114 12.6882 31.6167C15.0517 32.6895 17.3324 33.7668 19.4399 35.2324C22.2877 37.2127 22.3357 41.6823 19.4153 43.6532C19.1952 43.8017 18.9864 43.9677 18.7318 44.1516Z" fill="#8FD0E4"/>
+<path d="M13.0895 9.7432C11.5224 7.79182 11.6221 5.05913 13.3641 3.35834C16.2017 0.587838 19.6935 -0.335374 23.4799 0.104518C27.6153 0.584966 30.8158 2.8407 33.3107 6.18435C33.3903 6.29106 33.461 6.40546 33.5271 6.52148C33.5447 6.55241 33.5297 6.60265 33.5297 6.70216C33.0071 6.57225 32.5042 6.42883 31.9937 6.32341C28.7408 5.65159 26.0336 6.67506 24.023 9.30271C22.9491 10.7063 22.1753 12.3489 21.2686 13.8853C21.1572 14.0739 21.0617 14.2723 20.9282 14.524C18.2271 13.046 15.2543 12.1429 13.0895 9.7432Z" fill="#8FD0E4"/>
+</svg><span class="logo-text" style="text-transform: uppercase; margin-left: 8px; font-size: 20px; color: #1c4a8a;">SOFTVERSE SYSTEMS</span></a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html#hero" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About Us</a></li>
+        <li class="nav-dropdown mega-dropdown">
+          <a href="index.html#services" class="nav-link">Services <i class="fas fa-chevron-down"></i></a>
+          <div class="dropdown-content mega-menu">
+            <div class="mega-col"><h4>Emerging Technology</h4><a href="ai-chatbot-development.html">AI Chatbot Development</a><a href="ai-services.html">AI Consulting</a><a href="ai-machine-learning.html">AI Machine Learning</a><a href="artificial-intelligence.html">Artificial Intelligence</a><a href="chatbot-development.html">Chatbot Development</a><a href="cyber-security.html">Cyber Security</a><a href="generative-ai.html">Generative AI</a></div>
+            <div class="mega-col"><h4>Data Analytic</h4><a href="data-analytics-services.html">Data Analytics</a><a href="data-engineering-services.html">Data Engineering</a><a href="data-scientists.html">Data Science</a></div>
+            <div class="mega-col"><h4>Our Services</h4><a href="software-development-services.html">Software Development</a><a href="devops-services.html">DevOps</a><a href="digital-marketing-services.html">Digital Marketing</a><a href="ecommerce-development-services.html">Ecommerce Development</a><a href="enterprise-it-solutions.html">Enterprise IT</a><a href="full-stack-development-services.html">Full Stack Development</a><a href="it-staff-augmentation-services.html">IT Staff Augmentation</a><a href="mobile-application-development-services.html">Mobile App Development</a><a href="software-testing-services.html">Software Testing</a><a href="ui-ux-design-services.html">UI UX Design</a><a href="website-design-services.html">Website Design</a><a href="website-development-services.html">Website Development</a></div>
+          </div>
+        </li>
+        <li><a href="technology.html" class="nav-link active">Technology</a></li>
+        <li><a href="hire-developers.html" class="nav-link">Hire Developers</a></li>
+        <li><a href="career.html" class="nav-link">Career</a></li>
+        <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+      </ul>
+      <a href="contact.html" class="nav-cta" id="nav-cta">Book a Consultation</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div></nav>
+
+  <!-- ===== EXPERTISE HERO ===== -->
+  <section class="expertise-hero hero-geometric">
+    <div class="hero-bg-shapes">
+      <div class="geo-shape shape-v"></div>
+      <div class="geo-shape shape-circle-1" style="opacity: 0.5;"></div>
+      <div class="geo-shape shape-triangle-1"></div>
+      <div class="geo-shape shape-triangle-2"></div>
+    </div>
+    <div class="container reveal-up">
+      <div class="section-tag"><i class="fas fa-microchip"></i> Our Expertise</div>
+      <h1 style="font-size: 56px; line-height: 1.1; margin-bottom: 24px;">Mastering the <span class="text-gradient">Digital Frontier</span></h1>
+      <p style="font-size: 20px; max-width: 800px; margin: 0 auto; color: var(--gray-600);">We don't just use technology; we architect the future. Discover how our deep technical mastery across specialized domains drives tangible business value for our partners.</p>
+    </div>
+  </section>
+
+  <!-- ===== EXPERTISE DETAILS ===== -->
+  <section class="section" style="background: var(--white);">
+    <div class="container">
+      <div class="expertise-grid">
+        
+        <!-- Healthcare Systems -->
+        <div class="expertise-item reveal-up">
+          <div class="expertise-content">
+            <div class="expertise-badge">HealthTech</div>
+            <h2>Engineering High-Security <br><span class="text-gradient">Healthcare Digital Systems</span></h2>
+            <p>Our engineering team designs high-security, patient-centric platforms that revolutionize clinical workflows. We specialize in building HIPAA-compliant architectures that ensure data integrity while providing seamless interoperability across the global healthcare ecosystem.</p>
+            <ul class="expertise-features">
+              <li><i class="fas fa-heart-pulse"></i> HIPAA-compliant cloud storage and processing.</li>
+              <li><i class="fas fa-heart-pulse"></i> Patient portals and telemedicine platforms.</li>
+              <li><i class="fas fa-heart-pulse"></i> FHIR and HL7 data interoperability.</li>
+              <li><i class="fas fa-heart-pulse"></i> Healthcare analytics and patient tracking systems.</li>
+            </ul>
+          </div>
+          <div class="expertise-image">
+            <div class="expertise-shape-canvas">
+              <div class="geo-shape shape-circle-1" style="top: 20%; left: 20%; width: 180px; height: 180px; opacity: 0.4;"></div>
+              <div class="geo-shape shape-triangle-1" style="bottom: 15%; right: 15%; width: 120px; height: 120px; opacity: 0.3;"></div>
+              <div class="geo-shape marker-pulse" style="top: 50%; left: 50%; transform: translate(-50%, -50%);"></div>
+            </div>
+            <div class="headline-connector"></div>
+          </div>
+        </div>
+
+        <!-- AI-Native Services -->
+        <div class="expertise-item reveal-up">
+          <div class="expertise-content">
+            <div class="expertise-badge">AI-Native</div>
+            <h2>Designing Intelligence-First <br><span class="text-gradient">AI-Native Engineering</span></h2>
+            <p>We architect intelligence-first products, moving beyond simple integration to build core cognitive capabilities. Our AI-native approach leverages LLMs and agentic workflows to automate decision-making and deliver autonomous value within enterprise environments.</p>
+            <ul class="expertise-features">
+              <li><i class="fas fa-brain"></i> Custom LLM fine-tuning and deployment.</li>
+              <li><i class="fas fa-brain"></i> Agentic workflows and autonomous digital assistants.</li>
+              <li><i class="fas fa-brain"></i> Cognitive automation for complex business processes.</li>
+              <li><i class="fas fa-brain"></i> AI-first product architecture and design.</li>
+            </ul>
+          </div>
+          <div class="expertise-image">
+            <div class="expertise-shape-canvas">
+              <div class="geo-shape shape-v" style="display: block; top: 10%; left: 10%; width: 250px; height: 140px; opacity: 0.3; transform: rotate(-15deg);"></div>
+              <div class="geo-shape shape-triangle-2" style="bottom: -20px; right: -20px; width: 200px; height: 200px; opacity: 0.4;"></div>
+              <div class="geo-shape marker-pulse" style="bottom: 30%; left: 30%;"></div>
+            </div>
+            <div class="headline-connector"></div>
+          </div>
+        </div>
+
+        <!-- Cloud Related Services -->
+        <div class="expertise-item reveal-up">
+          <div class="expertise-content">
+            <div class="expertise-badge">Cloud Infrastructure</div>
+            <h2>Orchestrating Resilient <br><span class="text-gradient">Enterprise Cloud Services</span></h2>
+            <p>We engineer resilient, multi-cloud ecosystems that serve as the bedrock for modern digital enterprises. Our cloud experts optimize infrastructure for extreme scale, security, and cost-efficiency using state-of-the-art orchestration and automation tools.</p>
+            <ul class="expertise-features">
+              <li><i class="fas fa-cloud"></i> Multi-cloud and hybrid-cloud orchestration.</li>
+              <li><i class="fas fa-cloud"></i> Enterprise-scale Kubernetes (K8s) management.</li>
+              <li><i class="fas fa-cloud"></i> Serverless architectures and microservices.</li>
+              <li><i class="fas fa-cloud"></i> Automated CI/CD and cloud-native security.</li>
+            </ul>
+          </div>
+          <div class="expertise-image">
+            <div class="expertise-shape-canvas">
+              <div class="geo-shape shape-triangle-1" style="top: 10%; right: 10%; width: 150px; height: 150px; opacity: 0.4; transform: rotate(45deg);"></div>
+              <div class="geo-shape shape-circle-1" style="bottom: 10%; left: 10%; width: 120px; height: 120px; opacity: 0.3;"></div>
+              <div class="geo-shape shape-triangle-3" style="top: 30%; left: 20%; width: 100px; height: 200px; opacity: 0.2;"></div>
+            </div>
+            <div class="headline-connector"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA SECTION ===== -->
+  <section class="section cta-section">
+    <div class="cta-bg-elements"><div class="cta-circle cta-circle-1"></div><div class="cta-circle cta-circle-2"></div><div class="cta-circle cta-circle-3"></div></div>
+    <div class="container">
+      <div class="cta-content reveal-up">
+        <h2>Ready to Elevate Your <span class="text-gradient-light">Digital Ecosystem</span>?</h2>
+        <p>Let's discuss how our technical mastery can solve your most complex challenges and accelerate your business growth.</p>
+        <div class="cta-actions">
+          <a href="contact.html" class="btn btn-white">Get in Touch</a>
+          <a href="hire-developers.html" class="btn btn-outline-white">Hire Our Experts</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer" class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">
+          <svg width="34" height="47" viewBox="0 0 34 47" fill="none" xmlns="http://www.w3.org/2000/svg" style="height: 40px; width: auto;">
+<path d="M21.0502 32.6528C18.8189 30.9617 16.3098 29.9063 13.87 28.7068C11.9704 27.7729 10.0728 26.8004 8.29314 25.6533C2.60551 21.9873 2.16814 15.0681 3.76769 10.6369C4.73312 7.96242 7.14356 4.9717 9.43481 3.34009C9.30148 4.25249 9.1261 5.14915 9.04632 6.05458C8.7892 8.97285 9.8015 11.3294 12.1025 13.1106C14.3334 14.8375 16.8688 15.9875 19.371 17.2146C21.2343 18.1284 23.079 19.0952 24.8667 20.1533C29.1297 22.6765 30.7603 26.6615 30.6184 31.5028C30.4768 36.3348 27.9871 39.8596 24.3691 42.7005C24.3236 42.7362 24.2478 42.7317 24.0876 42.7688C25.2701 38.7038 24.5412 35.2564 21.0502 32.6528Z" fill="#6879F6"/>
+<path d="M18.7318 44.1516C10.9508 48.825 2.95092 44.2403 0 39.4082C0.552202 39.534 1.0327 39.6483 1.51523 39.7528C4.56984 40.4141 7.1758 39.6528 9.28329 37.2403C10.5434 35.7977 11.4617 34.1427 12.2831 32.4204C12.4057 32.1632 12.5393 31.9114 12.6882 31.6167C15.0517 32.6895 17.3324 33.7668 19.4399 35.2324C22.2877 37.2127 22.3357 41.6823 19.4153 43.6532C19.1952 43.8017 18.9864 43.9677 18.7318 44.1516Z" fill="#8FD0E4"/>
+<path d="M13.0895 9.7432C11.5224 7.79182 11.6221 5.05913 13.3641 3.35834C16.2017 0.587838 19.6935 -0.335374 23.4799 0.104518C27.6153 0.584966 30.8158 2.8407 33.3107 6.18435C33.3903 6.29106 33.461 6.40546 33.5271 6.52148C33.5447 6.55241 33.5297 6.60265 33.5297 6.70216C33.0071 6.57225 32.5042 6.42883 31.9937 6.32341C28.7408 5.65159 26.0336 6.67506 24.023 9.30271C22.9491 10.7063 22.1753 12.3489 21.2686 13.8853C21.1572 14.0739 21.0617 14.2723 20.9282 14.524C18.2271 13.046 15.2543 12.1429 13.0895 9.7432Z" fill="#8FD0E4"/>
+</svg><span class="logo-text" style="text-transform: uppercase; margin-left: 8px; font-size: 20px; color: #1c4a8a;">SOFTVERSE SYSTEMS</span></a>
+          <p class="footer-tagline">Engineering tomorrow's digital solutions today. Your trusted technology partner for AI, cloud, and enterprise software.</p>
+        </div>
+        <div class="footer-links-group">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Softverse</a></li>
+            <li><a href="technology.html">Technology</a></li>
+            <li><a href="hire-developers.html">Hire Developers</a></li>
+            <li><a href="career.html">Career</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="software-development-services.html">Software Development</a></li>
+            <li><a href="mobile-application-development-services.html">Mobile App Development</a></li>
+            <li><a href="artificial-intelligence.html">AI & ML Solutions</a></li>
+            <li><a href="cyber-security.html">Cyber Security</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="mailto:sales@softversesystems.com">sales@softversesystems.com</a></li>
+            <li><a href="mailto:info@softversesystems.com">info@softversesystems.com</a></li>
+            <li class="footer-address" style="margin-top: 15px; font-size: 14px; opacity: 0.8; line-height: 1.6;">
+              <i class="fas fa-location-dot" style="margin-right: 8px; color: var(--blue);"></i>
+              17371 S Manthey Rd,<br>Lathrop, California 95330
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Softverse Systems. All rights reserved.</p>
+      </div>
+    </div></footer>
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+  <script src="script.js"></script>
+</body>
+</html>
